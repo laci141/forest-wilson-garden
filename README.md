@@ -30,6 +30,7 @@ Day and night follow each other, and the moon has a different shape in every sea
 | Close a window | `Esc` |
 | Go to a season, or move within the year | Season buttons and slider |
 | Speed, from 0.2 to 2 | Speed slider |
+| Full or lighter graphics | `High` and `Low` buttons |
 | Sound on or off, with a volume for each sound | Speaker button |
 | Save a picture | Camera button |
 
