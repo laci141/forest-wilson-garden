@@ -8,4 +8,4 @@
 - Settings for Cloudflare Workers.
 
 ### Fixed
-- README: the online address did not work yet, so it gives the file to download until the page is live.
+- README: the online address is back, the page is live on Cloudflare.
