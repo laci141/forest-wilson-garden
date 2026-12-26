@@ -1,6 +1,6 @@
 # Forest Wilson Garden
 
-**Open the garden: https://forest-wilson-garden.laszlokasa6.workers.dev**
+**Open the garden:** download [index.html](https://github.com/laci141/forest-wilson-garden/raw/main/public/index.html) (right-click, Save link as) and open it in a browser. The online address follows as soon as it is live.
 
 An animated garden that lives through all four seasons in 160 seconds. Plants grow from seeds, bees visit the flowers, and rain and snow change the soil. Click anywhere to plant a seed.
 
